@@ -1,8 +1,29 @@
-torch>=2.0.0
-numpy>=1.22.0
-pandas>=1.5.0
-scikit-learn>=1.2.0
-matplotlib>=3.6.0
-seaborn>=0.12.0
-optuna>=3.2.0
-shap>=0.42.0
+# Python 3.11 pinned dependencies for BiLSTM-MHA (CAGEO-D-26-01287R1)
+
+# Note: For GPU acceleration, install PyTorch first with the appropriate CUDA index URL:
+
+#   pip install torch==2.4.1 --index-url https://download.pytorch.org/whl/cu124
+
+
+
+torch==2.4.1
+
+numpy==1.26.4
+
+pandas==2.2.2
+
+scipy==1.14.1
+
+scikit-learn==1.5.2
+
+xgboost==2.1.1
+
+optuna==4.0.0
+
+shap==0.46.0
+
+matplotlib==3.9.2
+
+seaborn==0.13.2
+
+tqdm==4.66.5
